@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "555778637683",
+    "project_id": "autohub-e37c3",
+    "storage_bucket": "autohub-e37c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:555778637683:android:3881e6af58d51455ca4f06",
+        "android_client_info": {
+          "package_name": "com.example.autohub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCpFB9qJqX6-o3yD0MhGbwwdGDjQlkgFyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
